@@ -1,0 +1,19 @@
+<h3>8. Sistema de Recomendaciones</h3>
+<p>
+    Selecciona un usuario para generarle recomendaciones de películas. El sistema encontrará a los usuarios más similares (vecinos) y predecirá qué películas le podrían gustar basándose en sus gustos.
+</p>
+
+<div id="ratings-table-container" class="result-container">
+    <!-- La tabla de calificaciones original se mostrará aquí -->
+</div>
+
+<div class="controls">
+    <label for="target-user-select">Recomendar para:</label>
+    <select id="target-user-select" class="btn"></select>
+    <label for="k-neighbors-input">Número de vecinos (k):</label>
+    <input type="number" id="k-neighbors-input" min="1" value="2" style="width: 60px;">
+    <button id="recommend-btn" class="btn">Obtener Recomendaciones</button>
+</div>
+
+<div id="result-ex8" class="result-container" style="display: none;"></div>
+<div id="debug-info" class="result-container" style="display: none; margin-top: 1rem;"></div>
